@@ -17,4 +17,4 @@ images:
     newTag: "1c6b2ae9b0e35e03e9f0357065eb4fa83c853c3d"
   - name: web
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/web
-    newTag: "1c6b2ae9b0e35e03e9f0357065eb4fa83c853c3d"
+    newTag: "PASTE_THE_ID_HERE"
