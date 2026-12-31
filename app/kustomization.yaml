@@ -1,0 +1,23 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+# Put everything in this namespace
+namespace: ecommerce
+
+# The files to use
+resources:
+  - catalog.yaml
+  - orders.yaml
+  - web.yaml
+
+# The version that runs. The tag is a commit in ecommerce-app
+images:
+  - name: catalog
+    newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/catalog
+    newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
+  - name: orders
+    newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/orders
+    newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
+  - name: web
+    newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/web
+    newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
