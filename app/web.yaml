@@ -1,4 +1,4 @@
-# The front door: AWS creates a load balancer with a public address
+# A private address for testing the new version
 apiVersion: v1
 kind: Service
 metadata:
@@ -14,12 +14,18 @@ spec:
       targetPort: 8080 # nginx listens here, inside the pod
 ---
 # Keep 2 pods running
-apiVersion: apps/v1
-kind: Deployment
+apiVersion: argoproj.io/v1alpha1
+kind: Rollout
 metadata:
   name: web
 spec:
   replicas: 2
+  strategy:
+    blueGreen:
+      activeService: web # visitors
+      previewService: web-preview # you
+      autoPromotionEnabled: false # wait until I promote
+      scaleDownDelaySeconds: 600 # keep the old version for 10 minutes
   selector:
     matchLabels:
       app: web
