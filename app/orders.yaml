@@ -15,7 +15,7 @@ kind: Deployment
 metadata:
   name: orders
 spec:
-  replicas: 2
+  replicas: 5
   selector:
     matchLabels:
       app: orders
