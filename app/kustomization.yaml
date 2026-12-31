@@ -14,10 +14,10 @@ resources:
 images:
   - name: catalog
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/catalog
-    newTag: "476af1fcfe8919e41765115c91588f6a649908ac"
+    newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
   - name: orders
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/orders
-    newTag: "476af1fcfe8919e41765115c91588f6a649908ac"
+    newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
   - name: web
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/web
-    newTag: "476af1fcfe8919e41765115c91588f6a649908ac"
+    newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
