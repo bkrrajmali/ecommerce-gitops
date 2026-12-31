@@ -14,10 +14,10 @@ resources:
 images:
   - name: catalog
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/catalog
-    newTag: "v2-wrong"
+    newTag: "a0f4ce240c39dba4d02f8c5c592ec2c6564ef973"
   - name: orders
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/orders
-    newTag: "v2-wrong"
+    newTag: "a0f4ce240c39dba4d02f8c5c592ec2c6564ef973"
   - name: web
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/web
-    newTag: "v2-wrong"
+    newTag: "a0f4ce240c39dba4d02f8c5c592ec2c6564ef973"
