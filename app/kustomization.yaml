@@ -20,4 +20,4 @@ images:
     newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
   - name: web
     newName: 175157388210.dkr.ecr.us-east-1.amazonaws.com/ecommerce/web
-    newTag: "5d355e4f5218bb9a338b6eaad61b0841bdde5336"
+    newTag: "6298285a850a44596fdc098749faa91be0152fdc"
